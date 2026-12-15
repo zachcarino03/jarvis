@@ -1,0 +1,4 @@
+[
+  { "label": "a university admissions office", "inbound": "from:admissions@school.edu" },
+  { "label": "a visa application", "inbound": "\"YOUR-TICKET-NUMBER\" OR from:visa-office.example.gov" }
+]

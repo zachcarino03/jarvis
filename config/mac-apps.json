@@ -1,0 +1,15 @@
+{
+  "_note": "Apps Jarvis may open. Add or remove apps here; the name must match the app in /Applications. Aliases are other things you might say.",
+  "apps": [
+    { "name": "Visual Studio Code", "aliases": ["vs code", "vscode", "code", "visual studio"] },
+    { "name": "Terminal", "aliases": [] },
+    { "name": "Google Chrome", "aliases": ["chrome"] },
+    { "name": "Safari", "aliases": [] },
+    { "name": "Finder", "aliases": [] },
+    { "name": "Notes", "aliases": [] },
+    { "name": "Calendar", "aliases": [] },
+    { "name": "Spotify", "aliases": [] },
+    { "name": "Claude", "aliases": ["claude app"] },
+    { "name": "Messages", "aliases": ["imessage"] }
+  ]
+}

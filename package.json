@@ -1,0 +1,46 @@
+{
+  "name": "zach-jarvis",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Zach's personal J.A.R.V.I.S. — runs on this Mac only",
+  "scripts": {
+    "dev": "concurrently -n server,app -c cyan,magenta \"npm:dev:server\" \"npm:dev:app\"",
+    "dev:server": "tsx watch server/src/index.ts",
+    "dev:app": "vite --config app/vite.config.ts",
+    "build": "vite build --config app/vite.config.ts",
+    "start": "tsx server/src/index.ts",
+    "typecheck": "tsc -p server/tsconfig.json --noEmit && tsc -p app/tsconfig.json --noEmit",
+    "test": "node --import tsx --test server/test/*.test.ts"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.322",
+    "@anthropic-ai/sdk": "^1.8.0",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "jszip": "^3.10.2",
+    "kokoro-js": "^1.2.1",
+    "marked": "^15.0.12",
+    "playwright-core": "^1.63.0",
+    "pptxgenjs": "^4.0.1",
+    "tsx": "^4.23.15",
+    "unpdf": "^2.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "concurrently": "^10.0.7",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vite": "^8.3.8"
+  }
+}

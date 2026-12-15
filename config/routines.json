@@ -1,0 +1,31 @@
+{
+  "_note": "Named routines. Each step is one Mac action: open_app {app}, open_url {url}, open_project {folder}, set_timer {minutes, label}, spotify {command: play|pause|next|previous|search, query}, youtube {query or url}. Jarvis shows the steps on an approval card before running them.",
+  "routines": [
+    {
+      "name": "study",
+      "aliases": ["study session", "study routine"],
+      "steps": [
+        { "action": "open_app", "app": "Notes" },
+        { "action": "spotify", "command": "search", "query": "lofi beats" },
+        { "action": "set_timer", "minutes": 50, "label": "Study session: take a 10 minute break" }
+      ]
+    },
+    {
+      "name": "coding",
+      "aliases": ["code session", "coding session", "coding routine"],
+      "steps": [
+        { "action": "open_app", "app": "Visual Studio Code" },
+        { "action": "open_app", "app": "Terminal" },
+        { "action": "set_timer", "minutes": 50, "label": "Coding session: stand up and stretch" }
+      ]
+    },
+    {
+      "name": "morning",
+      "aliases": ["morning routine"],
+      "steps": [
+        { "action": "open_app", "app": "Calendar" },
+        { "action": "open_url", "url": "https://mail.google.com" }
+      ]
+    }
+  ]
+}
